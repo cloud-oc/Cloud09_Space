@@ -53,7 +53,7 @@ menu = render(
     pulse(109, 12, 594, .028), pulse(110, 9, 8450, .019, 1370),
     pulse(115, 43, 105, .008))
 
-path = Path(__file__).resolve().parents[1] / 'public/audio/endspace/interface.wav'
+path = Path(__file__).resolve().parents[1] / 'themes/endspace/interface.wav'
 with wave.open(str(path), 'wb') as out:
     out.setparams((1, 2, rate, 0, 'NONE', 'NONE'))
     samples = np.concatenate([tap, opening, closing, menu])

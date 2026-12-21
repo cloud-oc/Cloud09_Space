@@ -3,6 +3,9 @@ import { siteConfig } from '@/lib/config'
 import InteractionSounds from '@/themes/endspace/components/InteractionSounds'
 import FloatingControls from '@/themes/endspace/components/FloatingControls'
 
+jest.mock('@/themes/endspace/components/recordingUrl', () => ({
+  recordingUrl: () => '/_next/static/media/interface.test.wav'
+}))
 jest.mock('@/lib/config', () => ({ siteConfig: jest.fn() }))
 jest.mock('notion-utils', () => ({ uuidToId: id => id }))
 jest.mock('@/themes/endspace/components/SideBar', () => ({

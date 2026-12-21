@@ -4,6 +4,9 @@ import { siteConfig } from '@/lib/config'
 import FloatingControls from '@/themes/endspace/components/FloatingControls'
 import { LayoutBase, LayoutSlug } from '@/themes/endspace'
 
+jest.mock('@/themes/endspace/components/recordingUrl', () => ({
+  recordingUrl: () => '/_next/static/media/interface.test.wav'
+}))
 jest.mock('@/lib/config', () => ({ siteConfig: jest.fn() }))
 jest.mock('@/lib/global', () => ({
   useGlobal: () => ({ onLoading: false, fullWidth: false })
